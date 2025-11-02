@@ -1,0 +1,15 @@
+Python
+
+venv/
+pycache/
+*.pyc
+
+Data files
+
+*.csv
+
+IDE / OS specific
+
+.idea/
+.vscode/
+*.DS_Store

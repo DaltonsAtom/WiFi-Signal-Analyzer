@@ -1,0 +1,17 @@
+# Core Data Science & Math
+pandas
+numpy
+scipy
+
+# Machine Learning
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Dashboard
+dash
+dash-bootstrap-components
+
